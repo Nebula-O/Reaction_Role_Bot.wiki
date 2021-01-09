@@ -2,7 +2,7 @@ Welcome to the Reaction_Role_Bot wiki!
 
 ## **Bot Setup**
 
-### 1. Clonethe repo.
+### 1. Clone the repo.
 
 ### 2. Install node.js.
 
