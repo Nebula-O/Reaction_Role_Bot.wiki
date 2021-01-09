@@ -4,10 +4,13 @@ Welcome to the Reaction_Role_Bot wiki!
 
 ### 1. Clone the repo.
 
-### 2. Install node.js.
+### 2. Install node.js, npm and npm modules.
 
 `sudo apt get update`
 `sudo apt install nodejs`
+`sudo apt install npm`
+`npm install dotenv`
+`npm install discord.js`
 
 ### 3. Change the settings in .env.
 
