@@ -18,7 +18,7 @@ Welcome to the Reaction_Role_Bot wiki!
 
 Put your token in the TOKEN variable.
 `GUILD_ID = "Put your guild id here"`<br>
-Enter reaction-role functions in the `ROLE_REACTIONS` variable in the following format:<br> `_messageid.onr.emojiid.addr.roleid_`<br>
+Enter reaction-role functions in the `ROLE_REACTIONS` variable in the following format:<br> `messageid.onr.emojiid.addr.roleid`<br>
 Separate multiple ones with commas (',').<br>
 E.g. "797552364520341564.onr.797552521400549387.addr.797529519555608596,797559385991806986.onr.797559385991806986.addr.792755235386163212"
 <br>`FORWARD_DMS_TO_CHANNEL="The id of the channel to monitor DMs from."`
